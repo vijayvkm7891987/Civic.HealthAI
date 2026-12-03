@@ -1,0 +1,8 @@
+{
+  "name": "CivicHealth AI — Care Navigation & Frontline Copilot",
+  "description": "Continuous Vernacular Voice, Maternal & Child Immunization Register with Overdue Alerts & Automated SMS Reminders, Facial Health Scanner, NCD Vitals Reporting, Offline Medicine & Refill Stock Tracker, ABDM Clinical Guardrails, and GPS Care Navigation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
